@@ -12,7 +12,7 @@ Repository: `GSEVS-Demo-Apparence-Generator`
 
 Demonstrates generation of appearance templates for GSEVS.
 
-**Status:** Demonstration, not for production. Source has not been published.
+**Status:** Demonstration, not for production.
 
 **Project credit:** ⋞Galactic-Shrine⋟.
 

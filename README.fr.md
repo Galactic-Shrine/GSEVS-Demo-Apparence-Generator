@@ -12,7 +12,7 @@ Dépôt : `GSEVS-Demo-Apparence-Generator`
 
 Présente la génération de modèles d’apparence pour GSEVS.
 
-**Statut :** Démonstration, non destinée à la production. Sources non publiées.
+**Statut :** Démonstration, non destinée à la production.
 
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
